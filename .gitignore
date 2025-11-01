@@ -1,0 +1,23 @@
+# Flutter & Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+.idea/
+.vscode/
+
+# iOS
+**/Pods/
+**/Podfile.lock
+**/Flutter/Flutter.podspec
+**/Flutter/flutter_export_environment.sh
+
+# Android
+**/local.properties
+**/.gradle/
+**/gradle-wrapper.jar
+
+# Misc
+.DS_Store
